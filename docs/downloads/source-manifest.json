@@ -6,17 +6,17 @@
       "skill": "redkollegiya",
       "package_path": "redkollegiya/SKILL.md",
       "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/SKILL.md",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/SKILL.md",
-      "safe_snapshot_sha256": "3ab34b3b65a4b489db4882a2807773d75424a40d75ada08c046928766817b948",
-      "sha256": "3ab34b3b65a4b489db4882a2807773d75424a40d75ada08c046928766817b948"
+      "public_commit": "8d14eb14209a54b38f3edb340d570308b75ad48f",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/8d14eb14209a54b38f3edb340d570308b75ad48f/.claude/skills/redkollegiya/SKILL.md",
+      "safe_snapshot_sha256": "443455cbd5cced7e338fed3f10e42f9fcf72778ad6ae83dc33625ce475b6dd7a",
+      "sha256": "443455cbd5cced7e338fed3f10e42f9fcf72778ad6ae83dc33625ce475b6dd7a"
     },
     {
       "skill": "redkollegiya",
       "package_path": "redkollegiya/agents/openai.yaml",
       "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/agents/openai.yaml",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/agents/openai.yaml",
+      "public_commit": "8d14eb14209a54b38f3edb340d570308b75ad48f",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/8d14eb14209a54b38f3edb340d570308b75ad48f/.claude/skills/redkollegiya/agents/openai.yaml",
       "safe_snapshot_sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364",
       "sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364"
     },
@@ -24,8 +24,8 @@
       "skill": "redkollegiya",
       "package_path": "redkollegiya/apply.py",
       "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/apply.py",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/apply.py",
+      "public_commit": "8d14eb14209a54b38f3edb340d570308b75ad48f",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/8d14eb14209a54b38f3edb340d570308b75ad48f/.claude/skills/redkollegiya/apply.py",
       "safe_snapshot_sha256": "d08261e9adae01afcf05a45fc55ed3658bfdc89a335b4a3348df94e4c7c22762",
       "sha256": "d08261e9adae01afcf05a45fc55ed3658bfdc89a335b4a3348df94e4c7c22762"
     },
@@ -33,8 +33,8 @@
       "skill": "redkollegiya",
       "package_path": "redkollegiya/assets/brand/icon-redkollegiya.png",
       "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
+      "public_commit": "8d14eb14209a54b38f3edb340d570308b75ad48f",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/8d14eb14209a54b38f3edb340d570308b75ad48f/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
       "safe_snapshot_sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7",
       "sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7"
     },
@@ -42,8 +42,8 @@
       "skill": "redkollegiya",
       "package_path": "redkollegiya/assets/brand/icon-redkollegiya.svg",
       "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
+      "public_commit": "8d14eb14209a54b38f3edb340d570308b75ad48f",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/8d14eb14209a54b38f3edb340d570308b75ad48f/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
       "safe_snapshot_sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930",
       "sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930"
     },
@@ -312,17 +312,17 @@
       "skill": "chukovsky",
       "package_path": "chukovsky/SKILL.md",
       "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/SKILL.md",
-      "public_commit": "b71639152a9482f8c6c0e9718f9db17d933d95a7",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/.claude/skills/chukovsky/SKILL.md",
-      "safe_snapshot_sha256": "9b0c254710e146e89a460fa6b2e3121ba4be8604e9c26456531dce37513aecf7",
-      "sha256": "9b0c254710e146e89a460fa6b2e3121ba4be8604e9c26456531dce37513aecf7"
+      "public_commit": "0ada8eaeae4e56f158f37ba914d687cd62eecd21",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/0ada8eaeae4e56f158f37ba914d687cd62eecd21/.claude/skills/chukovsky/SKILL.md",
+      "safe_snapshot_sha256": "30aa46648034e181ad4bd65fab1178c95109e575d0b1bb3d6d3bb40a403d1ebc",
+      "sha256": "30aa46648034e181ad4bd65fab1178c95109e575d0b1bb3d6d3bb40a403d1ebc"
     },
     {
       "skill": "chukovsky",
       "package_path": "chukovsky/agents/openai.yaml",
       "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/agents/openai.yaml",
-      "public_commit": "b71639152a9482f8c6c0e9718f9db17d933d95a7",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/.claude/skills/chukovsky/agents/openai.yaml",
+      "public_commit": "0ada8eaeae4e56f158f37ba914d687cd62eecd21",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/0ada8eaeae4e56f158f37ba914d687cd62eecd21/.claude/skills/chukovsky/agents/openai.yaml",
       "safe_snapshot_sha256": "b2a92dde10ba01483e5edca80c5ab4c53aec48447201456ea956f5a9774fbc45",
       "sha256": "b2a92dde10ba01483e5edca80c5ab4c53aec48447201456ea956f5a9774fbc45"
     },
@@ -330,8 +330,8 @@
       "skill": "chukovsky",
       "package_path": "chukovsky/assets/brand/icon-chukovsky.png",
       "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/assets/brand/icon-chukovsky.png",
-      "public_commit": "b71639152a9482f8c6c0e9718f9db17d933d95a7",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/.claude/skills/chukovsky/assets/brand/icon-chukovsky.png",
+      "public_commit": "0ada8eaeae4e56f158f37ba914d687cd62eecd21",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/0ada8eaeae4e56f158f37ba914d687cd62eecd21/.claude/skills/chukovsky/assets/brand/icon-chukovsky.png",
       "safe_snapshot_sha256": "1bb27895b7d8357f3887a822301a49d65c8e873c8091e20f190980ce8806924f",
       "sha256": "1bb27895b7d8357f3887a822301a49d65c8e873c8091e20f190980ce8806924f"
     },
@@ -339,8 +339,8 @@
       "skill": "chukovsky",
       "package_path": "chukovsky/assets/brand/icon-chukovsky.svg",
       "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/assets/brand/icon-chukovsky.svg",
-      "public_commit": "b71639152a9482f8c6c0e9718f9db17d933d95a7",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/.claude/skills/chukovsky/assets/brand/icon-chukovsky.svg",
+      "public_commit": "0ada8eaeae4e56f158f37ba914d687cd62eecd21",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/0ada8eaeae4e56f158f37ba914d687cd62eecd21/.claude/skills/chukovsky/assets/brand/icon-chukovsky.svg",
       "safe_snapshot_sha256": "4ae2e0ab1947a98473faa0bb33267b649576bf7708dde17e5285c984af3fac21",
       "sha256": "4ae2e0ab1947a98473faa0bb33267b649576bf7708dde17e5285c984af3fac21"
     },
@@ -502,9 +502,9 @@
     {
       "slug": "redkollegiya",
       "url": "https://github.com/beaverbeard/redkollegiya",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
+      "public_commit": "8d14eb14209a54b38f3edb340d570308b75ad48f",
       "archive": "redkollegiya.zip",
-      "sha256": "6b59adf6a747ea3cee1c93afeae24f1dc8b33a72ce39344ad74b6e71192f8d97"
+      "sha256": "d5f130be8e61d2f674b40477a4fc03e78fae968a9c454877e8128aa1582b8364"
     },
     {
       "slug": "vinogradov",
@@ -523,9 +523,9 @@
     {
       "slug": "chukovsky",
       "url": "https://github.com/beaverbeard/chukovsky",
-      "public_commit": "b71639152a9482f8c6c0e9718f9db17d933d95a7",
+      "public_commit": "0ada8eaeae4e56f158f37ba914d687cd62eecd21",
       "archive": "chukovsky.zip",
-      "sha256": "532a4075436a0be5597aed9b6c9ca6c21d4da74c5737ea93207c390c0294ffed"
+      "sha256": "adaef7d8a2adc4346ffaebe64993706998a65ce3c5c8a135176051d27a59e64f"
     },
     {
       "slug": "agranovsky",

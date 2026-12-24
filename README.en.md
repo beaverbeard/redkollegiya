@@ -130,6 +130,6 @@ Learn to give clearer briefs, retain your own voice and spot invented details. T
 
 Setup depends on the app. The complete workflow needs source search, script execution and access to all eight skills.
 
-The workflow instructions are in [SKILL.md](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/SKILL.md); [apply.py](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/apply.py) applies exact replacements. After changing the script, contributors should run `python3 apply.py --selftest`.
+The workflow instructions are in [SKILL.md](.claude/skills/redkollegiya/SKILL.md); [apply.py](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/apply.py) applies exact replacements. After changing the script, contributors should run `python3 apply.py --selftest`.
 
 [MIT](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/LICENSE) · Rodion Scryabin / [beaverbeard](https://github.com/beaverbeard)

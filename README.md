@@ -130,6 +130,6 @@ https://github.com/beaverbeard/redkollegiya
 
 Способ подключения зависит от приложения. Для полного процесса нужны поиск по источникам, выполнение скриптов и доступ ко всем восьми скиллам.
 
-Инструкции работы — в [SKILL.md](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/SKILL.md), точные замены вносит [apply.py](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/apply.py). После изменения скрипта разработчику нужно запустить `python3 apply.py --selftest`.
+Инструкции работы — в [SKILL.md](.claude/skills/redkollegiya/SKILL.md), точные замены вносит [apply.py](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/apply.py). После изменения скрипта разработчику нужно запустить `python3 apply.py --selftest`.
 
 [MIT](https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/LICENSE) · Родион Скрябин / [beaverbeard](https://github.com/beaverbeard)
