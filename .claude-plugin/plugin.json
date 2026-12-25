@@ -1,7 +1,7 @@
 {
   "name": "redkollegiya",
   "displayName": "Редколлегия",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Для русского языка · For Russian. Пишет и редактирует тексты. Помогает пройти путь от первого черновика до проверки фактов и финальной вычитки. / Writes and edits texts, from the first draft through fact-checking and final proofreading.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",

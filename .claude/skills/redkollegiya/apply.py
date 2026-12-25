@@ -75,7 +75,7 @@ APPLY_ALIASES = {"replace", "fix", "edit", "correct"}
 AUTHOR_MERGE_OVERLAP = 0.6
 # Зоны, где blocker без внесённой правки запрещает публикацию: ложный факт и смысловой дефект
 # (внутреннее противоречие, логическая дыра). Стилистика и норма без правки — выбор автора.
-HARD_ZONES = {"facts", "meaning"}
+HARD_ZONES = {"facts", "meaning", "off_limits"}
 
 
 # ---------------------------------------------------------------- якорение
@@ -219,6 +219,9 @@ def apply_findings(text, findings, max_growth=DEFAULT_MAX_GROWTH, protected=None
     candidates = []
     for f in findings:
         sev, act, edit = f["severity"], f["action"], f.get("edit")
+        if f.get("zone") == "off_limits" and sev == "blocker":
+            escalate(f, "ограничение раскрытия требует решения автора")
+            continue
         if act not in ACTIONS:
             escalate(f, f"неизвестный action «{act}» — не вносится")
             continue
@@ -227,6 +230,9 @@ def apply_findings(text, findings, max_growth=DEFAULT_MAX_GROWTH, protected=None
             continue
         if act == "flag":
             escalate(f, "замены нет — нужен автор или эксперт")
+            continue
+        if act == "suggest" and _hard(f):
+            escalate(f, "блокер требует решения автора")
             continue
         if sev == "author_choice" or act == "suggest":
             to_author.append(_to_author(f, "author_choice"))
@@ -257,7 +263,10 @@ def apply_findings(text, findings, max_growth=DEFAULT_MAX_GROWTH, protected=None
             for g in group:
                 escalate(g, "конфликт: одна цитата, разные замены у этапов")
             continue
-        head = dict(group[0])
+        # Дедуп не может понизить блокер из-за порядка этапов.
+        head = dict(max(group, key=lambda g: (
+            _hard(g), g["severity"] == "blocker", str(g.get("zone", "")), str(g.get("stage", "")),
+        )))
         head["_stages"] = sorted({str(g.get("stage", "?")) for g in group})
         head["_severity"] = "blocker" if any(g["severity"] == "blocker" for g in group) \
             else head["severity"]
