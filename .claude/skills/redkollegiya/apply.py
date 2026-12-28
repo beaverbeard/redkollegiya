@@ -118,6 +118,10 @@ def _norm_findings(raw):
         g["_id"] = n
         g["severity"] = str(g.get("severity") or "").strip()
         g["action"] = str(g.get("action") or "").strip()
+        if g.get("zone") == "off_limits":
+            # Never include restricted spans, replacements or comments in the report.
+            g = {key: g[key] for key in ("_id", "stage", "zone", "severity") if key in g}
+            g.update(action="flag", quote="", edit=None)
         edit = g.get("edit")
         if g["action"].lower() in APPLY_ALIASES and isinstance(edit, str) and edit.strip():
             g["note"] = f"action нормализован: {g['action']} → apply"
