@@ -117,6 +117,8 @@ These eight skills make up the writing toolkit. Below are their responsibilities
 
 Proofreading order: Chukovsky → Agranovsky → Slopotron → Rozental → Milchin. Preparing an author voice profile and writing a new draft are added when the task calls for them.
 
+Before Milchin, Redkollegiya reads the whole text again and checks how the paragraphs carry the opening promise through to the ending.
+
 ## The riidaktor newsletter
 
 In riidaktor, we explore how to write and edit texts with AI.
